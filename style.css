@@ -1,0 +1,130 @@
+:root {
+	--ui-color: #143252;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	background-color: lightgray;
+}
+
+p {
+	font-size: 24px;
+}
+
+.loader-container {
+	width: 1000px;
+	height: 700px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.loader {
+	width: 48px;
+	height: 48px;
+	border: 5px solid rgba(20, 50, 82, 0.2);
+	border-top-color: var(--ui-color);
+	border-radius: 50%;
+	animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+canvas {
+	display: block;
+	border-radius: 12px;
+}
+
+.button {
+	font-family: Arial, sans-serif;
+	border: 2px solid var(--ui-color);
+	background-color: lightgray;
+	padding: 10px 20px;
+	cursor: pointer;
+	color: var(--ui-color);
+	border-radius: 5px;
+	font-size: 16px;
+}
+
+.button:hover:not(:disabled) {
+	background-color: var(--ui-color);
+	color: white;
+}
+
+.button:disabled {
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+.segmented-control {
+	font-family: Arial, sans-serif;
+	display: inline-flex;
+	border: 2px solid var(--ui-color);
+	border-radius: 5px;
+	overflow: hidden;
+}
+
+.segmented-control input[type="radio"] {
+	display: none;
+}
+
+.segmented-control label {
+	display: block;
+	cursor: pointer;
+	user-select: none;
+}
+
+.segmented-control span {
+	display: block;
+	padding: 10px 20px;
+	color: var(--ui-color);
+	background-color: lightgray;
+	font-size: 16px;
+	transition: all 0.15s ease;
+}
+
+.segmented-control input[type="radio"]:checked + span {
+	background-color: var(--ui-color);
+	color: white;
+}
+
+.segmented-control:has(input[type="radio"]:disabled) {
+	opacity: 0.4;
+}
+
+.segmented-control label:has(input[type="radio"]:disabled) {
+	cursor: not-allowed;
+}
+
+.palette-btn {
+	cursor: pointer;
+	display: block;
+	position: relative;
+	height: 40px;
+	width: 40px;
+	border-radius: 10px;
+	border: 1px solid #000000;
+}
+
+.palette-item:hover .palette-btn {
+	transform: translateY(-5px);
+}
+
+.palette-btn.active::after {
+	content: "";
+	position: absolute;
+	left: 10%;
+	bottom: -10px;
+	width: 80%;
+	height: 4px;
+	background-color: var(--ui-color);
+	border-radius: 2px;
+	pointer-events: none;
+}

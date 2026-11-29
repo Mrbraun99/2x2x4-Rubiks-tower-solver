@@ -1,0 +1,7 @@
+{
+	"scripts": {
+		"gen:pdb": "bun --preload ./console/preload.js ./console/pdb.js",
+		"gen:cache": "bun --preload ./console/preload.js ./console/cache_table.js",
+		"gen:all": "bun run gen:pdb && bun run gen:cache"
+	}
+}
