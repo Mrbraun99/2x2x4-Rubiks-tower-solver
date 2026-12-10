@@ -15,7 +15,7 @@ export class EditorCube extends THREE.Group {
 			[Facing.Z_NEG]: new THREE.Vector3(0, 0, -1)
 		};
 
-		this.sticker_geometry = new RoundedTileGeometry({ width: 0.86, height: 0.86, depth: 0.04, radius: 0.07 });
+		this.sticker_geometry = new RoundedTileGeometry({ width: 0.86, height: 0.86, depth: 0.01, radius: 0.07 });
 		this.sticker_hitbox_geometry = new THREE.PlaneGeometry(0.86, 0.86);
 
 		const canvas = document.createElement("canvas");

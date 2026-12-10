@@ -10,11 +10,8 @@ export class EditorScene extends THREE.Scene {
 		this.dom_element = dom_element;
 		this.background = new THREE.Color("#9ac2e6");
 
-		const aspect = dom_element.width / dom_element.height;
-		const view_size = 7.6;
-
-		this.camera = new THREE.OrthographicCamera((-view_size * aspect) / 2, (view_size * aspect) / 2, view_size / 2, -view_size / 2, 0.1, 1000);
-		this.camera.position.set(0, 0, 10);
+		this.camera = new THREE.PerspectiveCamera(75, dom_element.width / dom_element.height, 0.1, 1000);
+		this.camera.position.set(0, 0, 6);
 		this.camera.lookAt(0, 0, 0);
 		this.add(this.camera);
 
