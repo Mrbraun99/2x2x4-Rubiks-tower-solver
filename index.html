@@ -78,11 +78,11 @@
 	<h1 style="font-size: 35px">About the project</h1>
 
 	<p>
-		As you might have guessed from the title, I’m a big fan of Rubik’s puzzles. (Shocking, I know.) Turns out I have an even bigger soft spot for making my computer solve them for me. Originally, I wanted to build a solver for the classic 3x3x3 Rubik’s Cube, and I insisted on making it truly optimal—always finding a solution in the absolute minimum number of moves. Since God’s Number in the Half-Turn Metric (where both 90° and 180° turns count as a single move—just like in this program) is only 20, how hard could it really be to find an optimal solution… right? Well, after doing a bit of research, it turned out that while medium-difficulty scrambles are manageable, anything around 17 or 18 moves already takes way too long to compute—and the fact that this is a JavaScript project running in the browser only makes things harder. That’s when I looked around my room and spotted my 2x2x4 Rubik’s Tower. A quick bit of math showed that it hit the exact sweet spot: complex enough to make for an interesting project, yet simple enough to find optimal solutions quickly.
+		As you might have guessed from the title, I’m a big fan of Rubik’s puzzles. (Shocking, I know.) Turns out I have an even bigger soft spot for making my computer solve them for me. Originally, I wanted to build a solver for the classic 3x3x3 Rubik’s Cube, and I insisted on making it truly optimal, always finding a solution in the absolute minimum number of moves. Since God’s Number in the Half-Turn Metric (where both 90° and 180° turns count as a single move, just like in this program) is only 20, how hard could it really be to find an optimal solution… right? Well, after doing a bit of research, it turned out that while medium-difficulty scrambles are manageable, anything around 17 or 18 moves already takes way too long to compute, and the fact that this is a JavaScript project running in the browser only makes things harder. That’s when I looked around my room and spotted my 2x2x4 Rubik’s Tower. A quick bit of math showed that it hit the exact sweet spot: complex enough to make for an interesting project, yet simple enough to find optimal solutions quickly.
 	</p>
 
 	<p>
-		Besides, picking the 2x2x4 makes the project more interesting on its own. Instead of just another 3x3x3 solver that everyone builds, it showcases a much more unique puzzle—and thanks to its shape-shifting nature, the 3D visuals are far more exciting to watch than a regular cube. And if you happen to own a physical 2x2x4 tower, you should definitely try out the built-in editor (discussed in the Editor section below): you can input your own puzzle’s state, and the program will guide you through the solution step by step. Both the <b>Japanese</b> and <b>Western</b> color schemes are supported as well, so even a different sticker layout won’t get in your way.
+		Besides, picking the 2x2x4 makes the project more interesting on its own. Instead of just another 3x3x3 solver that everyone builds, it showcases a much more unique puzzle, and thanks to its shape-shifting nature, the 3D visuals are far more exciting to watch than a regular cube. And if you happen to own a physical 2x2x4 tower, you should definitely try out the built-in editor (discussed in the Editor section below): you can input your own puzzle’s state, and the program will guide you through the solution step by step. Both the <b>Japanese</b> and <b>Western</b> color schemes are supported as well, so even a different sticker layout won’t get in your way.
 	</p>
 
 	<h1 style="font-size: 35px">Editor</h1>
@@ -96,7 +96,7 @@
 	</p>
 
 	<p>
-		Once all 6 faces match your puzzle, click <b>Create cube</b> to check the configuration and load it into the 3D view—your color scheme will be detected automatically. From there, hit <b>Solve</b> and use the step-by-step buttons below the canvas to walk through the optimal solution at your own pace.
+		Once all 6 faces match your puzzle, click <b>Create cube</b> to check the configuration and load it into the 3D view. Your color scheme will be detected automatically. From there, hit <b>Solve</b> and use the step-by-step buttons below the canvas to walk through the optimal solution at your own pace.
 	</p>
 
 	<template id="palette-item-template">
